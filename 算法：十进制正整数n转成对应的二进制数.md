@@ -5,6 +5,6 @@ public String change(int nums) {
 	for (int n = nums; n > 0; n /= 2) {
 		s = (n % 2) + s;
 	}
-        return s;		
+    return s;		
 }
 ```
