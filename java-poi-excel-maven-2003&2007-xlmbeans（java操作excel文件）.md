@@ -8,7 +8,7 @@
 			<artifactId>poi-ooxml</artifactId>
 			<version>3.9</version>
 		</dependency>`
-#####注意这个依赖，网上说windows下是不用引的，linux要引这个jar包
+#####注意这个依赖xmlbeans，网上说windows下是不用引的，linux要引这个jar包
 `<dependency>
 			<groupId>org.apache.xmlbeans</groupId>
 			<artifactId>xmlbeans</artifactId>
