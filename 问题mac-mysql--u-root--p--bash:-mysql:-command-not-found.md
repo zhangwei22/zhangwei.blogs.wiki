@@ -3,6 +3,8 @@
 ```mysql -u root -p password```
 ####终端显示：
 ```-bash: mysql: command not found```
+####如图：
+####![问题截图](/Users/zhangwei/Desktop/wiki.png)
 
 ###解决：
 ####bash下：
