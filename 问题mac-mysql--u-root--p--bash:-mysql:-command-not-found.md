@@ -6,12 +6,12 @@
 
 ###解决：
 ####bash下：
-`alias mysql=/usr/local/mysql/bin/mysql   
-alias mysqladmin=/usr/local/mysql/bin/mysqladmin`
+```alias mysql=/usr/local/mysql/bin/mysql```
+```alias mysqladmin=/usr/local/mysql/bin/mysqladmin`
 
 ####tcsh下：
-```alias mysql /usr/local/mysql/bin/mysql   
-alias mysqladmin /usr/local/mysql/bin/mysqladmin```
+```alias mysql /usr/local/mysql/bin/mysql```
+```alias mysqladmin /usr/local/mysql/bin/mysqladmin```
 
 
 ####那么接着就可以在终端上使用指令了，如设置密码
