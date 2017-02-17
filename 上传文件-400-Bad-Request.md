@@ -124,5 +124,7 @@ public class LivesGift {
 
 ```
 
-###问题：原来是bean中的giftImgUrl字段跟multipartRequest.getFile("giftImgUrl")重名了
-###解决：参数换一个名字就好了
+###问题：
+####原来是bean中的giftImgUrl字段跟multipartRequest.getFile("giftImgUrl")重名了
+###解决：
+####参数换一个名字就好了
