@@ -5,9 +5,9 @@
 ####上传的方式有很多，不一定要用ssh-copy-id
 ```
 * 第一种rsync
-rsync -av ~/.ssh/id_rsa.pub username@remote:~/.ssh/authorized_keys
+rsync -av ~/.ssh/id_rsa.pub username@remoteMachine:~/.ssh/authorized_keys
 * 第二种scp
-scp ~/.ssh/id_rsa.pub username@remote:~/.ssh/authorized_keys
+scp ~/.ssh/id_rsa.pub username@remoteMachine:~/.ssh/authorized_keys
 * 第三种ssh-copy-id
 ssh-copy-id -i ~/.ssh/id_rsa.pub username@remoteMachine
 ```
