@@ -26,13 +26,14 @@ javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is 
 ```
 -Dorg.uberfire.async.executor.safemode=true
 ```
+详情见：[https://my.oschina.net/liumaohua977/blog/781763](https://my.oschina.net/liumaohua977/blog/781763)
 
 #####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户
 ```
 <role rolename="kie-server"/>
-<user username="serveruser" password="my.s3cr3t.pass" roles="kie-server"/>
+<user username="kieserver" password="kieserver" roles="kie-server"/>
 ```
 * 启动tomcat生效，访问http://localhost:8081/kie-server-6.5.0.Final-webc/services/rest/server/，进去能看到一个简单的XML文档
 
