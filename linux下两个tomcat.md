@@ -7,4 +7,4 @@ export CATALINA_BASE2=/usr/local/kie-tomcat/apache-tomcat-7.0.75
 export CATALINA_HOME2=/usr/local/kie-tomcat/apache-tomcat-7.0.75
 ```
 
-#####3.CATALINA_HOME/bin/catalina.sh中的变量CATALINA_BASE和CATALINA_HOME都分别改成CATALINA_BASE2和CATALINA_HOME2
+#####3.CATALINA_HOME/bin/catalina.sh 中的变量 CATALINA_BASE 和 CATALINA_HOME 都分别改成 CATALINA_BASE2 和 CATALINA_HOME2
