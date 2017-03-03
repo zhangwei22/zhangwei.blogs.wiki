@@ -17,10 +17,14 @@
 <user username="serveruser" password="my.s3cr3t.pass" roles="kie-server"/>
 ```
 * 启动tomcat生效，访问http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7，登录配置
-* 加一个细节：启动tomcat报错，需要在setenv.sh文件中加 -Dorg.uberfire.async.executor.safemode=true
+* 加一个细节：启动tomcat报错
 ```
 警告: Unable to instantiate EJB Asynchronous Bean. Falling back to Executors' CachedThreadPool.
 javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is not bound in this Context. Unable to find [module].
+```
+需要在setenv.sh文件中加 
+```
+-Dorg.uberfire.async.executor.safemode=true
 ```
 
 #####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
