@@ -22,7 +22,7 @@
 警告: Unable to instantiate EJB Asynchronous Bean. Falling back to Executors' CachedThreadPool.
 javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is not bound in this Context. Unable to find [module].
 ```
-需要在setenv.sh文件中加 
+需要在setenv.sh文件中额外再加 
 ```
 -Dorg.uberfire.async.executor.safemode=true
 ```
