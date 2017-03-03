@@ -4,8 +4,8 @@
 
 #####2.下载Drools Workbench（Tomcat 7+ WAR）和KIE Execution Server（kie-server-6.5.0.Final-webc）
 
-#####3.
-
+#####3.先来装一下workbench：
+* 
 #####
 
 #####
