@@ -13,8 +13,8 @@
 * 修改tomcat里conf目录下的server.xml的Host标签Value的className="org.apache.catalina.valves.AccessLogValve"
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户
 ```
-<role rolename="kie-server"/>
-<user username="serveruser" password="my.s3cr3t.pass" roles="kie-server"/>
+<role rolename="admin"/>
+<user username="drools" password="drools" roles="admin"/>
 ```
 * 启动tomcat生效，访问http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7，登录配置
 * 加一个细节：启动tomcat报错
