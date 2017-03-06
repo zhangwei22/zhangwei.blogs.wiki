@@ -8,10 +8,32 @@
 * 阅读docs说在war包下有一个readme.txt文件，对安装过程有详细的说明
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
 * 在tomcat的conf目录创建btm-config.properties和resources.properties 文件，里面的内容见readme.txt
+```
+//btm-config.properties中的内容：
+bitronix.tm.serverId=tomcat-btm-node0
+bitronix.tm.journal.disk.logPart1Filename=${btm.root}/work/btm1.tlog
+bitronix.tm.journal.disk.logPart2Filename=${btm.root}/work/btm2.tlog
+bitronix.tm.resource.configuration=${btm.root}/conf/resources.properties
+```
+```
+//resources.properties中的内容：
+resource.ds1.className=bitronix.tm.resource.jdbc.lrc.LrcXADataSource
+resource.ds1.uniqueName=jdbc/jbpm
+resource.ds1.minPoolSize=10
+resource.ds1.maxPoolSize=20
+resource.ds1.driverProperties.driverClassName=com.mysql.jdbc.Driver
+resource.ds1.driverProperties.url=jdbc:mysql://127.0.0.1:3306/drools?useUnicode=true&characterEncoding=UTF-8
+resource.ds1.driverProperties.user=root
+resource.ds1.driverProperties.password=mimidai123
+resource.ds1.allowLocalTransactions=true
+```
 * 在tomcat的bin目录下创建setenv.sh文件，里面内容见readme.txt（这里注意一个细节，里面的内容是在同一行，如果是复制粘贴的话，它是在多行，要改到一行）
 * 在tomcat的lib目录放入kie-tomcat-integration-6.2.0.Final.jar和jacc-1.0.jar包
-* 修改tomcat里conf目录下的server.xml的Host标签Value的className="org.apache.catalina.valves.AccessLogValve"
-* 在tomcat里的conf目录下的tomcat-users.xml添加一个用户
+* 修改tomcat里conf目录下的server.xml的Host标签Value的className：
+```
+<Valve className="org.kie.integration.tomcat.JACCValve" /> 
+```
+* 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
 ```
 <role rolename="admin"/>
 <user username="drools" password="drools" roles="admin"/>
@@ -21,21 +43,38 @@
 <!--<property name="hibernate.dialect" value="org.hibernate.dialect.H2Dialect"/>-->
 <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL5Dialect"/>
 ```
+* 在conf目录下修改context.xml文件：
+```
+<Resource name="jdbc/jbpm" auth="Container" type="javax.sql.DataSource" 
+        driverClassName="com.mysql.jdbc.Driver" 
+        url="jdbc:mysql://127.0.0.1:3306/drools?useUnicode=true&amp;characterEncoding=UTF-8" 
+        username="root" 
+        password="mimidai123" 
+        maxActive="20" 
+        maxIdle="1" 
+        maxWait="5000" />
+```
+* 在mysql中建立一个库，名为drools:
+```
+//登录数据库
+create database drools;
+```
 * 启动tomcat生效，访问http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7，登录配置
 * 加一个细节：启动tomcat报错
 ```
 警告: Unable to instantiate EJB Asynchronous Bean. Falling back to Executors' CachedThreadPool.
 javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is not bound in this Context. Unable to find [module].
 ```
-需要在setenv.sh文件中额外再加 
+需要在setenv.sh文件中额外再加：
 ```
 -Dorg.uberfire.async.executor.safemode=true
 ```
 详情见：[https://my.oschina.net/liumaohua977/blog/781763](https://my.oschina.net/liumaohua977/blog/781763)
 
+
 #####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
-* 在tomcat里的conf目录下的tomcat-users.xml添加一个用户
+* 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
 ```
 <role rolename="kie-server"/>
 <user username="kieserver" password="kieserver" roles="kie-server"/>
