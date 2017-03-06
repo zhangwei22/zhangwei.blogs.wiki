@@ -26,7 +26,7 @@ resource.ds1.maxPoolSize=20
 resource.ds1.driverProperties.driverClassName=com.mysql.jdbc.Driver
 resource.ds1.driverProperties.url=jdbc:mysql://127.0.0.1:3306/drools?useUnicode=true&characterEncoding=UTF-8
 resource.ds1.driverProperties.user=root
-resource.ds1.driverProperties.password=mimidai123
+resource.ds1.driverProperties.password=root
 resource.ds1.allowLocalTransactions=true
 ```
 
@@ -60,7 +60,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME \-Dbitron
         driverClassName="com.mysql.jdbc.Driver" 
         url="jdbc:mysql://127.0.0.1:3306/drools?useUnicode=true&amp;characterEncoding=UTF-8" 
         username="root" 
-        password="mimidai123" 
+        password="root" 
         maxActive="20" 
         maxIdle="1" 
         maxWait="5000" />
