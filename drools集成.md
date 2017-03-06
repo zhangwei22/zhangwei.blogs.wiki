@@ -16,6 +16,11 @@
 <role rolename="admin"/>
 <user username="drools" password="drools" roles="admin"/>
 ```
+* 到webapps/kie-drools-wb-6.5.0.Final-tomcat7/WEB-INF/classes/META-INF/目录下，修改persistence.xml文件中的数据库方言（注掉上一行，改成下一行）：
+```
+<!--<property name="hibernate.dialect" value="org.hibernate.dialect.H2Dialect"/>-->
+<property name="hibernate.dialect" value="org.hibernate.dialect.MySQL5Dialect"/>
+```
 * 启动tomcat生效，访问http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7，登录配置
 * 加一个细节：启动tomcat报错
 ```
