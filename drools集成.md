@@ -41,16 +41,19 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME \-Dbitron
 ```
 <Valve className="org.kie.integration.tomcat.JACCValve" /> 
 ```
+
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
 ```
 <role rolename="admin"/>
 <user username="drools" password="drools" roles="admin"/>
 ```
+
 * 到webapps/kie-drools-wb-6.5.0.Final-tomcat7/WEB-INF/classes/META-INF/目录下，修改persistence.xml文件中的数据库方言（注掉上一行，改成下一行）：
 ```
 <!--<property name="hibernate.dialect" value="org.hibernate.dialect.H2Dialect"/>-->
 <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL5Dialect"/>
 ```
+
 * 在conf目录下修改context.xml文件：
 ```
 <Resource name="jdbc/jbpm" auth="Container" type="javax.sql.DataSource" 
@@ -78,17 +81,21 @@ export JAVA_OPTS="-d64 -server -showversion -Xms1024m -Xmx1024m -XX:PermSize=256
 //登录数据库
 create database drools;
 ```
+
 * 启动tomcat生效，访问http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7，登录配置
+
 * 加一个细节：启动tomcat报错
 ```
 警告: Unable to instantiate EJB Asynchronous Bean. Falling back to Executors' CachedThreadPool.
 javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is not bound in this Context. Unable to find [module].
 ```
-需要在setenv.sh文件中额外再加(详情见：[https://my.oschina.net/liumaohua977/blog/781763](https://my.oschina.net/liumaohua977/blog/781763))：
+需要在setenv.sh文件中额外再加：
 ```
 -Dorg.uberfire.async.executor.safemode=true
 ```
-* 说明，我这里的TOMCAT环境变量配置是这么的：
+详情见：[https://my.oschina.net/liumaohua977/blog/781763](https://my.oschina.net/liumaohua977/blog/781763)
+
+* 说明，我这里的TOMCAT环境变量配置（在/etc/profile）：
 ```
 export CATALINA_BASE=/usr/local/apache-tomcat-7.0.75
 export CATALINA_HOME=/usr/local/apache-tomcat-7.0.75
