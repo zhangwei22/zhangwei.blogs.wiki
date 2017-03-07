@@ -140,6 +140,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 ![remote server](/Users/zhangwei/Desktop/remote-server.png)
 
 
+
 ####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
