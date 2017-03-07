@@ -1,4 +1,4 @@
-###自己也是初识drools，分享一下搭建过程，共勉。如有理解不对的地方望指出
+###自己也是初识drools，分享一下搭建过程，共勉。如有理解不对的地方望君指出
 
 ####1.先去drools官网drools.org下载必要的war包（我的服务器用的是tomcat）
 
@@ -112,6 +112,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 -Dorg.kie.server.user=tomcat -Dorg.kie.server.pwd=tomcat -Dorg.kie.server.controller.user=tomcat -Dorg.kie.server.controller.pwd=tomcat
 ```
 再启动tomcat，可以看见remote server了：
+![remote server](/Users/zhangwei/Desktop/remote-server.png)
 
 
 ####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
