@@ -101,7 +101,29 @@ javax.naming.NameNotFoundException: Name [module/SimpleAsyncExecutorService] is 
 -Dorg.uberfire.async.executor.safemode=true
 ```
 详情见：[https://my.oschina.net/liumaohua977/blog/781763](https://my.oschina.net/liumaohua977/blog/781763)
-######2.原来的setenv.sh的配置是按照官方的文档复制粘贴过来的，workbench在执行服务器/远程服务器选项下什么都没有
+######2.启动tomcat，报错端口被占用：
+```
+Caused by: java.io.IOException: Failed to open server socket for /127.0.0.1:9418
+	at org.uberfire.java.nio.fs.jgit.daemon.git.Daemon.start(Daemon.java:213)
+	at org.uberfire.java.nio.fs.jgit.JGitFileSystemProvider.buildAndStartDaemon(JGitFileSystemProvider.java:611)
+	... 28 more
+Caused by: java.net.BindException: 地址已在使用 (Bind failed)
+	at java.net.PlainSocketImpl.socketBind(Native Method)
+	at java.net.AbstractPlainSocketImpl.bind(AbstractPlainSocketImpl.java:387)
+	at java.net.ServerSocket.bind(ServerSocket.java:375)
+	at java.net.ServerSocket.<init>(ServerSocket.java:237)
+	at org.uberfire.java.nio.fs.jgit.daemon.git.Daemon.start(Daemon.java:211)
+	... 29 more
+```
+看哪个进程在用这个端口，并kill：
+```
+[root@bogon bin]# lsof -i:9418
+COMMAND   PID USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+java    38081 root  466u  IPv6 189641      0t0  TCP localhost:git (LISTEN)
+[root@bogon bin]# kill 38081
+[root@bogon bin]# 
+```
+######3.原来的setenv.sh的配置是按照官方的文档复制粘贴过来的，workbench在执行服务器/远程服务器选项下什么都没有
 看了这篇文章[Installing KIE Server and Workbench on same server](http://mswiderski.blogspot.jp/2015/10/installing-kie-server-and-workbench-on.html)，把setenv.sh中的内容换成了这个(记得把kie-wb和kie-server换成你自己的)：
 ```
 CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbpm.cdi.bm=java:comp/env/BeanManager -Dbitronix.tm.configuration=$CATALINA_HOME/conf/btm-config.properties -Djbpm.tsr.jndi.lookup=java:comp/env/TransactionSynchronizationRegistry -Djava.security.auth.login.config=$CATALINA_HOME/webapps/kie-wb/WEB-INF/classes/login.config -Dorg.kie.server.persistence.ds=java:comp/env/jdbc/jbpm -Dorg.kie.server.persistence.tm=org.hibernate.service.jta.platform.internal.BitronixJtaPlatform -Dorg.kie.server.id=tomcat-kieserver -Dorg.kie.server.location=http://localhost:8080/kie-server/services/rest/server -Dorg.kie.server.controller=http://localhost:8080/kie-wb/rest/controller"
