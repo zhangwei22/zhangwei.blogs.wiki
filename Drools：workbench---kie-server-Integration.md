@@ -4,7 +4,7 @@
 
 ####2.下载Drools Workbench（Tomcat 7+ WAR）和KIE Execution Server（kie-server-6.5.0.Final-webc）
 
-####3.先来装一下workbench：（安装在8080端口的tomcat下）
+####3.先来装一下workbench：（8080端口）
 * 阅读docs说在war包下有一个README.txt文件，对安装过程有详细的说明
 
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录，另外地，mysql-connector-java-5.1.6.jar包也要放在该目录下
@@ -141,7 +141,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 
 
 
-####4.安装KIE Execution Server：（安装在8081端口的tomcat下）
+####4.安装KIE Execution Server：（8080端口）
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
 ```
