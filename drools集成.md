@@ -71,7 +71,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 export CATALINA_OPTS="-Dbtm.root=$CATALINA_HOME \
         -Dbitronix.tm.configuration=$CATALINA_HOME/conf/btm-config.properties \
         -Djbpm.tsr.jndi.lookup=java:comp/env/TransactionSynchronizationRegistry \
-        -Djava.security.auth.login.config=$CATALINA_HOME/webapps/kie-drools/WEB-INF/classes/login.config \
+        -Djava.security.auth.login.config=$CATALINA_HOME/webapps/kie-drools-wb-6.5.0.Final-tomcat7/WEB-INF/classes/login.config \
         -Dorg.jboss.logging.provider=jdk"
 export JAVA_OPTS="-d64 -server -showversion -Xms1024m -Xmx1024m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:CICompilerCount=8 -XX:+UseCompressedOops -XX:-DontCompileHugeMethods -Xss256k -XX:+AggressiveOpts -XX:+UseBiasedLocking -XX:MaxTenuringThreshold=31 -XX:+CMSParallelRemarkEnabled -XX:+UseCMSCompactAtFullCollection -XX:+UseFastAccessorMethods -Djava.awt.headless=true -XX:+UseCMSInitiatingOccupancyOnly -XX:+UseGCOverheadLimit -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:MaxGCPauseMillis=200 -Dorg.kie.demo=false"
 ```
