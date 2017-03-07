@@ -153,7 +153,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
   <user username="tomcat" password="tomcat" roles="admin,manager,manager-gui,kie-server,rest-all"/>
 </tomcat-users>
 ```
-* 启动tomcat生效，访问http://localhost:8081/kie-server-6.5.0.Final-webc/services/rest/server/，进去能看到一个简单的XML文档[具体细节参考](http://stackoverflow.com/questions/26551535/setup-drools-kie-execution-server-credentials)
+* 启动tomcat生效，访问http://localhost:8081/kie-server-6.5.0.Final-webc/services/rest/server/，进去能看到一个简单的XML文档。[具体细节](http://stackoverflow.com/questions/26551535/setup-drools-kie-execution-server-credentials)
 
 
 ####5.java代码来测试与应用：
