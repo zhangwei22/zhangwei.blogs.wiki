@@ -106,15 +106,93 @@ export CATALINA_HOME=/usr/local/apache-tomcat-7.0.75
 * 首先准备它所需要的jar包：btm-2.1.4.jar; btm-tomcat55-lifecycle-2.1.4.jar; h2-1.3.168.jar; jta-1.1.jar; slf4j-api-1.7.2.jar;slf4j-jdk14-1.7.2.jar放到tomcat的lib目录
 * 在tomcat里的conf目录下的tomcat-users.xml添加一个用户：
 ```
-<role rolename="admin"/>
-  <role rolename="kie-server"/>
+<tomcat-users>
   <role rolename="manager"/>
+  <role rolename="admin"/>
+  <role rolename="kie-server"/>
   <role rolename="manager-gui"/>
-<user username="drools" password="mimidai123" roles="admin,manager,manager-gui,kie-server"/>
+  <role rolename="rest-all"/>
+  <user username="tomcat" password="tomcat" roles="admin,manager,manager-gui,kie-server,rest-all"/>
+</tomcat-users>
 ```
 * 启动tomcat生效，访问http://localhost:8081/kie-server-6.5.0.Final-webc/services/rest/server/，进去能看到一个简单的XML文档
 
-#####
+#####5.java代码来测试与应用：
+```lang:java
+//测试代码：
+package os.nut.drools;
+
+import java.util.LinkedList;
+import java.util.List;
+
+import org.kie.api.KieServices;
+import org.kie.api.command.Command;
+import org.kie.api.command.KieCommands;
+import org.kie.api.runtime.ExecutionResults;
+import org.kie.server.api.marshalling.MarshallingFormat;
+import org.kie.server.api.model.ServiceResponse;
+import org.kie.server.client.KieServicesClient;
+import org.kie.server.client.KieServicesConfiguration;
+import org.kie.server.client.KieServicesFactory;
+import org.kie.server.client.RuleServicesClient;
+
+import org.ske.cub.cubpro.CubObject;
+
+/**
+ * @author yiming
+ * 
+ * @description 本例子为kie-server java client json 调用droos规则
+ */
+public class KieServerClientTest {
+
+	private static String url = "http://150.95.135.36:8080/kie-server-6.5.0.Final-webc/services/rest/server";
+	private static String username = "tomcat";
+	private static String password = "tomcat";
+	private static String container = "cubContainer";
+	private static String kieSession = "cubSession";
+
+	public static void main(String[] args) {
+		// bean 路径必须与kie-web上的bean 路径包名字段完全相同
+		CubObject cubObj = new CubObject();
+		cubObj.setMoneyAmount(5999);
+		KieServicesConfiguration config = KieServicesFactory.newRestConfiguration(url, username, password);
+		config.setMarshallingFormat(MarshallingFormat.JSON);
+		config.setTimeout(30000L);
+
+		KieServicesClient client = KieServicesFactory.newKieServicesClient(config);
+		RuleServicesClient rules = client.getServicesClient(RuleServicesClient.class);
+
+		KieCommands cmdFactory = KieServices.Factory.get().getCommands();
+
+		List<Command<?>> commands = new LinkedList<Command<?>>();
+		commands.add(cmdFactory.newInsert(cubObj, "cubObj"));
+		commands.add(cmdFactory.newFireAllRules());
+		ServiceResponse<org.kie.api.runtime.ExecutionResults> response = rules.executeCommandsWithResults(container,
+				cmdFactory.newBatchExecution(commands, kieSession));
+
+		System.out.println(response.getMsg());
+		ExecutionResults result = response.getResult();
+		cubObj = (CubObject) result.getValue("cubObj");
+		System.out.println(cubObj.getDecisionPath());
+	}
+}
+```
+
+* 运行结果：
+```
+Container cubContainer successfully called.
+GM999
+```
+* 遇到的问题：
+######1.url中的kie-server要对应自己的kie-server的名字；
+######2.kiesession为空，要在workbench中项目的META-INF/kmodule.xml加上kbase和ksession：
+```
+<kmodule xmlns="http://jboss.org/kie/6.0.0/kmodule" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <kbase name="cubBase" packages="org.ske.cub.cubpro">
+        <ksession name="cubSession" />
+    </kbase>
+</kmodule>
+```
 
 #####
 
