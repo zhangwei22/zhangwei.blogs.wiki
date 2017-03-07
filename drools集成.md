@@ -32,7 +32,7 @@ resource.ds1.allowLocalTransactions=true
 
 * 在tomcat的bin目录下创建setenv.sh文件，里面内容如下（这里注意一个细节，里面的内容是在同一行，如果是复制粘贴的话，它是在多行，要改到一行）：
 ```
-CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME \-Dbitronix.tm.configuration=$CATALINA_HOME/conf/btm-config.properties \-Djbpm.tsr.jndi.lookup=java:comp/env/TransactionSynchronizationRegistry \-Djava.security.auth.login.config=$CATALINA_HOME/webapps/kie-drools-wb/WEB-INF/classes/login.config \-Dorg.jboss.logging.provider=jdk \-Dorg.uberfire.async.executor.safemode=true"
+CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbpm.cdi.bm=java:comp/env/BeanManager -Dbitronix.tm.configuration=$CATALINA_HOME/conf/btm-config.properties -Djbpm.tsr.jndi.lookup=java:comp/env/TransactionSynchronizationRegistry -Djava.security.auth.login.config=$CATALINA_HOME/webapps/kie-drools-wb-6.5.0.Final-tomcat7/WEB-INF/classes/login.config -Dorg.kie.server.persistence.ds=java:comp/env/jdbc/jbpm -Dorg.kie.server.persistence.tm=org.hibernate.service.jta.platform.internal.BitronixJtaPlatform -Dorg.kie.server.id=testServer -Dorg.kie.server.location=http://localhost:8080/kie-server-6.5.0.Final-webc/services/rest/server -Dorg.kie.server.controller=http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7/rest/controller -Dorg.kie.server.user=tomcat -Dorg.kie.server.pwd=tomcat -Dorg.kie.server.controller.user=tomcat -Dorg.kie.server.controller.pwd=tomcat"
 ```
 
 * 在tomcat的lib目录放入kie-tomcat-integration-6.2.0.Final.jar和jacc-1.0.jar包
