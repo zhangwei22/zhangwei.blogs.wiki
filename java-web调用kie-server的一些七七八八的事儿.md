@@ -123,7 +123,7 @@ Caused by: org.springframework.beans.factory.BeanCreationException: Could not au
 	... 26 common frames omitted
 ```
 
-#####2.pom.xml
+#####2.pom.xml配置：
 ```
 <dependency>
 			<groupId>org.kie.server</groupId>
