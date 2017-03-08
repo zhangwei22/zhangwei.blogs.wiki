@@ -94,6 +94,7 @@ export CATALINA_HOME=/usr/local/apache-tomcat-7.0.75
 ```
 
 * 遇到的问题：
+
 ######1.启动tomcat报错
 ```
 警告: Unable to instantiate EJB Asynchronous Bean. Falling back to Executors' CachedThreadPool.
@@ -224,6 +225,7 @@ Container cubContainer successfully called.
 GM999
 ```
 * 遇到的问题：
+
 ######1.url中的kie-server要对应自己的kie-server的名字，我的是kie-server-6.5.0.Final-webc；
 ######2.kiesession为空，要在workbench中项目的META-INF/kmodule.xml加上kbase和ksession：
 ```
