@@ -140,6 +140,9 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 再启动tomcat，可以看见remote server了：
 ![remote server](/Users/zhangwei/Desktop/remote-server.png)
 
+* 参考博客：
+[jboss规则引擎KIE Drools 6.3.0 Final 教程(1)](http://m.blog.csdn.net/article/details?id=51143914) 
+
 
 
 ####4.安装KIE Execution Server：（8080端口）
@@ -236,6 +239,9 @@ GM999
 </kmodule>
 ```
 ######3.这里要注意，在代码中javabean的路经和名字要跟workbench对应，并且字段也要对应。
+
+* 参考博客：
+[kie-server java client json for drools6.4](http://m.blog.csdn.net/article/details?id=52369143)
 
 #####
 
