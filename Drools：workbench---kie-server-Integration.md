@@ -138,7 +138,7 @@ CATALINA_OPTS="-Xmx512M -XX:MaxPermSize=512m -Dbtm.root=$CATALINA_HOME -Dorg.jbp
 -Dorg.kie.server.user=tomcat -Dorg.kie.server.pwd=tomcat -Dorg.kie.server.controller.user=tomcat -Dorg.kie.server.controller.pwd=tomcat
 ```
 再启动tomcat，可以看见remote server了：
-![remote server](/Users/zhangwei/Desktop/remote-server.png)
+![remote server](http://zwsee.com:8989/images/github/remote-server.png)
 
 * 参考博客：
 [jboss规则引擎KIE Drools 6.3.0 Final 教程(1)](http://m.blog.csdn.net/article/details?id=51143914) 
