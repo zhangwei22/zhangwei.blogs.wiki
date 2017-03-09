@@ -65,15 +65,15 @@ public class ExecuteDroolsService {
 #####1.pom.xml配置：
 ```
 <dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-api</artifactId>
-			<version>6.5.0.Final</version>
-		</dependency>
-		<dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-client</artifactId>
-			<version>6.5.0.Final</version>
-		</dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-api</artifactId>
+	<version>6.5.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-client</artifactId>
+	<version>6.5.0.Final</version>
+</dependency>
 ```
 
 tomcat启动报错：
@@ -126,30 +126,30 @@ Caused by: org.springframework.beans.factory.BeanCreationException: Could not au
 #####2.pom.xml配置：
 ```
 <dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-api</artifactId>
-			<version>6.4.0.Final</version>
-		</dependency>
-		<dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-client</artifactId>
-			<version>6.4.0.Final</version>
-		</dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-api</artifactId>
+	<version>6.4.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-client</artifactId>
+	<version>6.4.0.Final</version>
+</dependency>
 ```
 tomcat启动报错同上。
 
 #####3.pom.xml配置：
 ```
 <dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-api</artifactId>
-			<version>6.3.0.Final</version>
-		</dependency>
-		<dependency>
-			<groupId>org.kie.server</groupId>
-			<artifactId>kie-server-client</artifactId>
-			<version>6.3.0.Final</version>
-		</dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-api</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-client</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
 ```
 
 tomcat启动成功，但在执行这条语句RuleServicesClient rules = client.getServicesClient(RuleServicesClient.class);的时候报错：
