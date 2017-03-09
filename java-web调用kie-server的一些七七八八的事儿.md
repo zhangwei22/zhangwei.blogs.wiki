@@ -168,3 +168,23 @@ org.kie.server.client.KieServicesException: Server that this client is connected
 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_111]
 	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_111]
 ```
+
+#####4.pom.xml配置（参考：[KIE Server: Extend KIE Server client with new capabilities](http://mswiderski.blogspot.jp/2015/12/kie-server-extend-kie-server-client.html)）：
+```
+<dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-api</artifactId>
+	<version>6.4.0-SNAPSHOT</version>
+</dependency>
+<dependency>
+	<groupId>org.kie.server</groupId>
+	<artifactId>kie-server-client</artifactId>
+	<version>6.4.0-SNAPSHOT</version>
+</dependency>
+```
+发现maven下载不了这两个jar包。
+
+#####5.pom.xml version用6.3.0.Final，RuleServicesClient改成RulesMinaServicesClient：
+RulesMinaServicesClient解析不了
+
+#####6.
