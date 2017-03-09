@@ -187,4 +187,31 @@ org.kie.server.client.KieServicesException: Server that this client is connected
 #####5.pom.xml version用6.3.0.Final，RuleServicesClient改成RulesMinaServicesClient：
 RulesMinaServicesClient解析不了
 
-#####6.
+#####6.pom.xml version用6.5.0.Final，查看错误日志（见上面），发现循环依赖：
+```
+Circular reference involving containing bean
+```
+查看pom.xml文件发现这些的版本比较低：
+```
+<dependency>
+	<groupId>org.kie</groupId>
+	<artifactId>kie-api</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.kie</groupId>
+	<artifactId>kie-internal</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.drools</groupId>
+	<artifactId>drools-core</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
+<dependency>
+	<groupId>org.drools</groupId>
+	<artifactId>drools-jsr94</artifactId>
+	<version>6.3.0.Final</version>
+</dependency>
+```
+把版本都改成6.5.0.Final，再启tomcat就好了。
