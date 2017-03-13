@@ -42,3 +42,5 @@ java.lang.OutOfMemoryError: Java heap space
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:241)
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:208)
 ```
+把内存设置大一点，如下（具体根据自己的情况定，我开始从256调到512没用，再调到1024）：
+![config memory](http://zwsee.com:8989/images/github/wb-re001.png)
