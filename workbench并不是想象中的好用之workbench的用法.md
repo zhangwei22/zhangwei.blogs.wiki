@@ -185,3 +185,22 @@ java.net.SocketTimeoutException: Read timed out
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-coyote.jar:7.0.72]
 	at java.lang.Thread.run(Thread.java:745) [na:1.8.0_111]
 ```
+shutdown tomcat 显示如下日志：
+```
+警告: Unable to rollback transaction
+java.lang.IllegalStateException: no transaction started on this thread
+	at bitronix.tm.BitronixTransactionManager.setRollbackOnly(BitronixTransactionManager.java:171)
+	at org.drools.persistence.jta.JtaTransactionManager.rollback(JtaTransactionManager.java:255)
+	at org.jbpm.shared.services.impl.TransactionalCommandService.rollbackTransaction(TransactionalCommandService.java:89)
+	at org.jbpm.shared.services.impl.TransactionalCommandService.execute(TransactionalCommandService.java:77)
+	at org.jbpm.executor.impl.jpa.ExecutorQueryServiceImpl.getRequestForProcessing(ExecutorQueryServiceImpl.java:211)
+	at org.jbpm.executor.impl.AvailableJobsExecutor.executeJob(AvailableJobsExecutor.java:36)
+	at org.jbpm.executor.impl.ExecutorRunnable.run(ExecutorRunnable.java:42)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:308)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$301(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:294)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1142)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:617)
+	at java.lang.Thread.run(Thread.java:745)
+```
