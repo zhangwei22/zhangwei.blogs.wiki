@@ -204,3 +204,7 @@ java.lang.IllegalStateException: no transaction started on this thread
 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:617)
 	at java.lang.Thread.run(Thread.java:745)
 ```
+再启动tomcat，报错：
+```
+警告: Exception encountered while syncing with controller at http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7/rest/controller/server/mimidaiModule error Error while sending PUT request to http://localhost:8080/kie-drools-wb-6.5.0.Final-tomcat7/rest/controller/server/mimidaiModule response code 401
+```
