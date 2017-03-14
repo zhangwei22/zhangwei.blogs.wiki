@@ -44,6 +44,7 @@ java.lang.OutOfMemoryError: Java heap space
 ```
 把内存设置大一点，如下（具体根据自己的情况定，我开始从256调到512没用，再调到1024）：
 ![config memory](http://zwsee.com:8989/images/github/wb-re001.png)
+主要原因：[Drools 6.4.0Final版本KieScanner内存泄漏Bug](https://my.oschina.net/duanjunwei/blog/740877)
 再启tomcat调接口，报错超时：
 ```
 java.net.SocketTimeoutException: Read timed out
