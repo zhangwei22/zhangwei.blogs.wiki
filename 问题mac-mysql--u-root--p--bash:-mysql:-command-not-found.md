@@ -9,8 +9,7 @@ mysql -u root -p password
 ```
 ####
 如图：
-#### ![问题截图](/Users/zhangwei/Desktop/wiki.png)
-
+#### ![问题](http://zwsee.com:8989/images/github/mac-mysql-alias1.png)
 ### 解决：
 #### bash下：
 ```
@@ -35,3 +34,4 @@ alias mysqladmin /usr/local/mysql/bin/mysqladmin
 ```
 mysqladmin -u root -p password
 ```
+![问题](http://zwsee.com:8989/images/github/mac-mysql-alias2.png)
