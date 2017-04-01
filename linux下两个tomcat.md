@@ -1,10 +1,10 @@
-####要改三个地方：
-#####1.CATALINA_HOME/conf/server.xml中的三个端口都改掉，改成与另一个tomcat不同
+####要改三个地方：   
+#####1.CATALINA_HOME/conf/server.xml中的三个端口都改掉，改成与另一个tomcat不同   
 
-#####2./etc/profile环境变量再加一组
+#####2./etc/profile环境变量再加一组   
 ```
-export CATALINA_BASE2=/usr/local/kie-tomcat/apache-tomcat-7.0.75
-export CATALINA_HOME2=/usr/local/kie-tomcat/apache-tomcat-7.0.75
+export CATALINA_BASE2=/usr/local/kie-tomcat/apache-tomcat-7.0.75   
+export CATALINA_HOME2=/usr/local/kie-tomcat/apache-tomcat-7.0.75   
 ```
 
 #####3.CATALINA_HOME/bin/catalina.sh 中最上面加上环境变量的引用：
