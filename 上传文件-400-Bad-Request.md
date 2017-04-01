@@ -1,5 +1,5 @@
-###问题再现
-####前端html
+### 问题再现
+#### 前端html
 ```
 <html>
  <head></head>
@@ -37,7 +37,7 @@
  </body>
 </html>
 ```
-####前端js代码
+#### 前端js代码
 ```
 $('#saveGiftBtn').on('click', function() {
 			var price = $.trim($('#giftPrice').val());
@@ -69,9 +69,9 @@ $('#saveGiftBtn').on('click', function() {
 			});
 		});
 ```
-####后端接收请求的java代码
+#### 后端接收请求的java代码
 ```
-#####LivesGiftController.java
+##### LivesGiftController.java
 @RequestMapping("addLivesGift")
 	@ResponseBody
 	public void addLivesGift(HttpServletRequest request, LivesGift livesGift) {
@@ -95,7 +95,7 @@ $('#saveGiftBtn').on('click', function() {
 		this.livesGiftService.addLivesGift(livesGift);
 	}
 
-#####LivesGift.java
+##### LivesGift.java
 package com.witcool.admin.pojo;
 public class LivesGift {
 
@@ -124,7 +124,7 @@ public class LivesGift {
 
 ```
 
-###问题：
-####原来是bean中的giftImgUrl字段跟multipartRequest.getFile("giftImgUrl")重名了
-###解决：
-####参数换一个名字就好了
+### 问题：
+#### 原来是bean中的giftImgUrl字段跟multipartRequest.getFile("giftImgUrl")重名了
+### 解决：
+#### 参数换一个名字就好了
