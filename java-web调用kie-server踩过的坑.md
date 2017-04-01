@@ -1,5 +1,5 @@
-####事故描述：
-#####java调用kie server代码：
+#### 事故描述：
+##### java调用kie server代码：
 ```
 package com.mimidai.cms.service.drools;
 
@@ -62,7 +62,7 @@ public class ExecuteDroolsService {
 
 ```
 
-#####1.pom.xml配置：
+##### 1.pom.xml配置：
 ```
 <dependency>
 	<groupId>org.kie.server</groupId>
@@ -138,7 +138,7 @@ Caused by: org.springframework.beans.factory.BeanCreationException: Could not au
 ```
 tomcat启动报错同上。
 
-#####3.pom.xml配置：
+##### 3.pom.xml配置：
 ```
 <dependency>
 	<groupId>org.kie.server</groupId>
@@ -169,7 +169,7 @@ org.kie.server.client.KieServicesException: Server that this client is connected
 	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_111]
 ```
 
-#####4.pom.xml配置（参考：[KIE Server: Extend KIE Server client with new capabilities](http://mswiderski.blogspot.jp/2015/12/kie-server-extend-kie-server-client.html)）：
+##### 4.pom.xml配置（参考：[KIE Server: Extend KIE Server client with new capabilities](http://mswiderski.blogspot.jp/2015/12/kie-server-extend-kie-server-client.html)）：
 ```
 <dependency>
 	<groupId>org.kie.server</groupId>
@@ -184,10 +184,10 @@ org.kie.server.client.KieServicesException: Server that this client is connected
 ```
 发现maven下载不了这两个jar包。
 
-#####5.pom.xml version用6.3.0.Final，RuleServicesClient改成RulesMinaServicesClient：
+##### 5.pom.xml version用6.3.0.Final，RuleServicesClient改成RulesMinaServicesClient：
 RulesMinaServicesClient解析不了
 
-#####6.pom.xml version用6.5.0.Final，查看错误日志（见上面），发现循环依赖：
+##### 6.pom.xml version用6.5.0.Final，查看错误日志（见上面），发现循环依赖：
 ```
 Circular reference involving containing bean
 ```
