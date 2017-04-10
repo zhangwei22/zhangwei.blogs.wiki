@@ -3,17 +3,21 @@
 
 ### 博客大体说的很清楚，但是对于maven项目，它没有说明具体细节
 #### 1.maven依赖，在pom文件加这个
-`<dependency>
-			<groupId>org.apache.poi</groupId>
-			<artifactId>poi-ooxml</artifactId>
-			<version>3.9</version>
-		</dependency>`
+```
+<dependency>
+	<groupId>org.apache.poi</groupId>
+	<artifactId>poi-ooxml</artifactId>
+	<version>3.9</version>
+</dependency>
+```
 ##### 注意这个依赖xmlbeans，网上说windows下是不用引的，linux要引这个jar包
-`<dependency>
-			<groupId>org.apache.xmlbeans</groupId>
-			<artifactId>xmlbeans</artifactId>
-			<version>2.6.0</version>
-		</dependency>`
+```
+<dependency>
+	<groupId>org.apache.xmlbeans</groupId>
+	<artifactId>xmlbeans</artifactId>
+	<version>2.6.0</version>
+</dependency>
+```
 
 #### 2.注意，poi-ooxml引了就行了，不用再引poi或者其它的poi依赖包，poi-ooxml自动会引
 
