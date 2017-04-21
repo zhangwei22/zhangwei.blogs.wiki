@@ -2,7 +2,12 @@
 
 #### mac没有ssh-copy-id命令
 
-#### 上传的方式有很多，不一定要用ssh-copy-id
+#### 如果本机没有生成密钥对，则用命令生成一下：
+```
+ssh-keygen -t rsa
+```
+
+#### 上传的方式有很多，不一定要用ssh-copy-id：
 ```
 * 第一种rsync
 rsync -av ~/.ssh/id_rsa.pub username@remoteMachine:~/.ssh/authorized_keys
