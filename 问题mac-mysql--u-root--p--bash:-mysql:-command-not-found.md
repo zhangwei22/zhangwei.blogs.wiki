@@ -28,6 +28,12 @@ alias mysql /usr/local/mysql/bin/mysql
 ```
 alias mysqladmin /usr/local/mysql/bin/mysqladmin
 ```
+### 或者配置mysql的环境变量
+在profile文件中加上（mac中是bash_profile）:
+```
+export PATH=/usr/local/mysql/bin/mysql:$PATH
+```
+source profile生效
 
 
 #### 那么接着就可以在终端上使用指令了，如设置密码
