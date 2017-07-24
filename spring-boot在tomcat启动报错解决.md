@@ -88,4 +88,12 @@ Caused by: java.lang.NoSuchMethodError: org.springframework.web.context.support.
 ```
 mvn clean install -Dmaven.test.skip=true -P dev
 ```
-3.
+3.在idea中看maven的show dependency依赖冲突图显示没有依赖冲突
+4.最后发现在pom中多了一个spring的依赖，把这个依赖去掉就好了
+```
+<dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring</artifactId>
+            <version>2.5.6.SEC03</version>
+        </dependency>
+```
