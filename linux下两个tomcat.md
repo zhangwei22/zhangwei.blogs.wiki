@@ -9,8 +9,8 @@ export CATALINA_HOME2=/usr/local/kie-tomcat/apache-tomcat-7.0.75
 
 ##### 3.CATALINA_HOME/bin/catalina.sh 中最上面加上环境变量的引用：
 ```
-export CATALINA_HOME=$CATALINA_BASE2
-export CATALINA_BASE=$CATALINA_HOME2
+export CATALINA_BASE=$CATALINA_BASE2
+export CATALINA_HOME=$CATALINA_HOME2
 ```
 
 ##### 注意：当改好这些，启功tomcat，可能还报异常：
