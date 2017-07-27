@@ -13,6 +13,8 @@ export CATALINA_BASE=$CATALINA_BASE2
 export CATALINA_HOME=$CATALINA_HOME2
 ```
 
+##### 提示：修改了profile文件后要source /etc/profile使其生效
+
 ##### 注意：当改好这些，启功tomcat，可能还报异常：
 ```
 Cannot find /bin/setclasspath.sh
