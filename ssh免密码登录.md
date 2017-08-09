@@ -16,3 +16,8 @@ scp ~/.ssh/id_rsa.pub username@remoteMachine:~/.ssh/authorized_keys
 * 第三种ssh-copy-id
 ssh-copy-id -i ~/.ssh/id_rsa.pub username@remoteMachine
 ```
+
+#### 如果服务器已经有了authorized_keys文件，那么你就要把id_rsa.pub追加到authorized_keys中了
+```
+cat id_rsa.pub >> authorized_keys
+```
