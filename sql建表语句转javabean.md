@@ -2,7 +2,7 @@
 ### 直接上java代码
 ### 说明：对大部分mysql表转换有效，纯手写，可能有一些bug。如有发现，欢迎交流
 ```
-package com.rules.web.controller;
+package com.web.controller;
 
 import com.alibaba.druid.util.StringUtils;
 import org.slf4j.Logger;
