@@ -4,6 +4,7 @@
 &ensp;[1.2 java调用kie server踩的坑](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.2-java-web调用kie-server踩过的坑)  
 &ensp;[1.3 workbranch并不是想象中的好用](https://github.com/zhangwei22/zhangwei.blogs/wiki/workbench%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%83%B3%E8%B1%A1%E4%B8%AD%E7%9A%84%E5%A5%BD%E7%94%A8%E4%B9%8Bworkbench%E7%9A%84%E7%94%A8%E6%B3%95/_edit)    
 &ensp;[2.1 linux下配置两个tomcat](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.1-linux%E4%B8%8B%E4%B8%A4%E4%B8%AAtomcat)   
+&ensp;[3.1 jenkins一键部署配置](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.1-jenkins%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE)   
 
 * 原理机制   
 &ensp;1. [ip寻址的原理及arp协议、rarp协议的原理](https://github.com/zhangwei22/zhangwei.blogs/wiki/ip%E5%AF%BB%E5%9D%80%E7%9A%84%E5%8E%9F%E7%90%86%E5%8F%8Aarp%E5%8D%8F%E8%AE%AE%E3%80%81rarp%E5%8D%8F%E8%AE%AE%E7%9A%84%E5%8E%9F%E7%90%86)   
