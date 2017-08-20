@@ -20,6 +20,10 @@
 &ensp;[3.0 java编译报错:LifecycleException](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-java%E5%90%AF%E5%8A%A8%E7%BC%96%E8%AF%91%E6%8A%A5%E9%94%99)   
 &ensp;[4.0 java上传文件 400 Bad Request](https://github.com/zhangwei22/zhangwei.blogs/wiki/4.0-%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6-400-Bad-Request)   
 
+* spring boot   
+
+* spring cloud   
+
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
 &ensp;[2.0 ssh免密码登录](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-ssh%E5%85%8D%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)   
