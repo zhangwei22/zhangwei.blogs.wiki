@@ -21,6 +21,7 @@
 &ensp;[4.0 java上传文件 400 Bad Request](https://github.com/zhangwei22/zhangwei.blogs/wiki/4.0-%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6-400-Bad-Request)   
 
 * spring boot   
+&ensp;[1.0 spring boot在tomcat中启动报错](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-spring-boot%E5%9C%A8tomcat%E5%90%AF%E5%8A%A8%E6%8A%A5%E9%94%99%E8%A7%A3%E5%86%B3)
 
 * spring cloud   
 
