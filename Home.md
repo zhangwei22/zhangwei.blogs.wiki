@@ -24,4 +24,4 @@
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
 &ensp;[2.0 ssh免密码登录](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-ssh%E5%85%8D%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)   
-&ensp;[3.0 mac删除IntelliJ安装缓存](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-IntelliJ:How-to-clean-IntelliJ-cache,-preferences,-etc-on-Mac-OS-X-%3F)
+&ensp;[3.0 mac删除IntelliJ安装缓存](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-mac%E5%88%A0%E9%99%A4IntelliJ%E5%AE%89%E8%A3%85%E7%BC%93%E5%AD%98)
