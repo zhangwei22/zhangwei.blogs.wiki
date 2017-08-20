@@ -7,7 +7,7 @@
 &ensp;[3.0 jenkins一键部署配置](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.1-jenkins%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE)   
 
 * 原理机制   
-&ensp;1. [ip寻址的原理及arp协议、rarp协议的原理](https://github.com/zhangwei22/zhangwei.blogs/wiki/ip%E5%AF%BB%E5%9D%80%E7%9A%84%E5%8E%9F%E7%90%86%E5%8F%8Aarp%E5%8D%8F%E8%AE%AE%E3%80%81rarp%E5%8D%8F%E8%AE%AE%E7%9A%84%E5%8E%9F%E7%90%86)   
+&ensp;[1.0 ip寻址的原理及arp协议、rarp协议的原理](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-ip寻址的原理及arp协议、rarp协议的原理)   
 &ensp;2. [线程的五种状态](https://github.com/zhangwei22/zhangwei.blogs/wiki/%E7%BA%BF%E7%A8%8B%E7%9A%84%E4%BA%94%E7%A7%8D%E7%8A%B6%E6%80%81)   
 
 * 算法   
