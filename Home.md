@@ -8,7 +8,7 @@
 
 * 原理机制   
 &ensp;[1.0 ip寻址的原理及arp协议、rarp协议的原理](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-ip寻址的原理及arp协议、rarp协议的原理)   
-&ensp;2. [线程的五种状态](https://github.com/zhangwei22/zhangwei.blogs/wiki/%E7%BA%BF%E7%A8%8B%E7%9A%84%E4%BA%94%E7%A7%8D%E7%8A%B6%E6%80%81)   
+&ensp;[2.0 线程的五种状态](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-线程的五种状态)   
 
 * 算法   
 &ensp;1. [输出所有的组合](https://github.com/zhangwei22/zhangwei.blogs/wiki/%E6%9C%89n%E4%B8%AAchar%E6%95%B0%E7%BB%84%EF%BC%88List-char%5B%5D-%EF%BC%89%EF%BC%8C%E4%BB%8E%E6%AF%8F%E4%B8%AA%E6%95%B0%E7%BB%84%E5%8F%96%E5%87%BA%E4%B8%80%E4%B8%AAchar%E7%BB%84%E6%88%90%E4%B8%80%E4%B8%AA%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%8C%E8%BE%93%E5%87%BA%E6%89%80%E6%9C%89%E7%9A%84%E7%BB%84%E5%90%88)   
