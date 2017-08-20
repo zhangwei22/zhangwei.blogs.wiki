@@ -18,7 +18,7 @@
 &ensp;[1.0 java操作excel文件](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E6%93%8D%E4%BD%9Cexcel%E6%96%87%E4%BB%B6)     
 &ensp;[2.0 jsp页面直接跳转到jsp页面的乱码问题](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-jsp%E9%A1%B5%E9%9D%A2%E7%9B%B4%E6%8E%A5%E8%B7%B3%E8%BD%AC%E5%88%B0jsp%E9%A1%B5%E9%9D%A2%E7%9A%84%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98)   
 &ensp;[3.0 java编译报错:LifecycleException](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-java%E5%90%AF%E5%8A%A8%E7%BC%96%E8%AF%91%E6%8A%A5%E9%94%99)   
-&ensp;[4.0 java上传文件 400 Bad Request](https://github.com/zhangwei22/zhangwei.blogs/wiki/%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6-400-Bad-Request)   
+&ensp;[4.0 java上传文件 400 Bad Request](https://github.com/zhangwei22/zhangwei.blogs/wiki/4.0-%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6-400-Bad-Request)   
 
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
