@@ -2,7 +2,7 @@
 * 安装搭建使用   
 &ensp;[1.0 drools规则引擎搭建](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-Drools%EF%BC%9Aworkbench---kie-server-Integration)   
 &ensp;[1.1 java调用kie server踩的坑](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.1-java-web%E8%B0%83%E7%94%A8kie-server%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91)  
-&ensp;[1.2 workbranch并不是想象中的好用](https://github.com/zhangwei22/zhangwei.blogs/wiki/workbench%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%83%B3%E8%B1%A1%E4%B8%AD%E7%9A%84%E5%A5%BD%E7%94%A8%E4%B9%8Bworkbench%E7%9A%84%E7%94%A8%E6%B3%95/_edit)    
+&ensp;[1.2 workbranch并不是想象中的好用](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.2-workbench%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%83%B3%E8%B1%A1%E4%B8%AD%E7%9A%84%E5%A5%BD%E7%94%A8%E4%B9%8Bworkbench%E7%9A%84%E7%94%A8%E6%B3%95)    
 &ensp;[2.0 linux下配置两个tomcat](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.1-linux%E4%B8%8B%E4%B8%A4%E4%B8%AAtomcat)   
 &ensp;[3.0 jenkins一键部署配置](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.1-jenkins%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE)   
 
