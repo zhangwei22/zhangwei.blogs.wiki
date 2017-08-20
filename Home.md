@@ -1,7 +1,7 @@
 ### 目录
 * 安装搭建使用   
 &ensp;[1.1 drools规则引擎搭建](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.1-Drools：workbench---kie-server-Integration)   
-&ensp;[1.2 java调用kie server踩的坑](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.2-java-web调用kie-server踩过的坑)
+&ensp;[1.2 java调用kie server踩的坑](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.2-java-web调用kie-server踩过的坑)   
 &ensp;2. [linux下两个tomcat](https://github.com/zhangwei22/zhangwei.blogs/wiki/linux%E4%B8%8B%E4%B8%A4%E4%B8%AAtomcat)   
 
 * 原理机制   
