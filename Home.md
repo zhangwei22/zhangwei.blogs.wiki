@@ -12,7 +12,7 @@
 
 * 算法   
 &ensp;[1.0 输出所有的组合](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-%E8%BE%93%E5%87%BA%E6%89%80%E6%9C%89%E7%9A%84%E7%BB%84%E5%90%88)   
-&ensp;2. [十进制正整数n转成对应的二进制数](https://github.com/zhangwei22/zhangwei.blogs/wiki/%E7%AE%97%E6%B3%95%EF%BC%9A%E5%8D%81%E8%BF%9B%E5%88%B6%E6%AD%A3%E6%95%B4%E6%95%B0n%E8%BD%AC%E6%88%90%E5%AF%B9%E5%BA%94%E7%9A%84%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%95%B0)   
+&ensp;[2.0 十进制正整数n转成对应的二进制数](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-%E5%8D%81%E8%BF%9B%E5%88%B6%E6%AD%A3%E6%95%B4%E6%95%B0n%E8%BD%AC%E6%88%90%E5%AF%B9%E5%BA%94%E7%9A%84%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%95%B0)   
 
 * 踩坑标记   
 &ensp;1. [java操作excel文件](https://github.com/zhangwei22/zhangwei.blogs/wiki/java-poi-excel-maven-2003&2007-xlmbeans%EF%BC%88java%E6%93%8D%E4%BD%9Cexcel%E6%96%87%E4%BB%B6%EF%BC%89)   
