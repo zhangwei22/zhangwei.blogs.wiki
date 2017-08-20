@@ -15,7 +15,7 @@
 &ensp;[2.0 十进制正整数n转成对应的二进制数](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-%E5%8D%81%E8%BF%9B%E5%88%B6%E6%AD%A3%E6%95%B4%E6%95%B0n%E8%BD%AC%E6%88%90%E5%AF%B9%E5%BA%94%E7%9A%84%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%95%B0)   
 
 * 踩坑标记   
-&ensp;1. [java操作excel文件](https://github.com/zhangwei22/zhangwei.blogs/wiki/java-poi-excel-maven-2003&2007-xlmbeans%EF%BC%88java%E6%93%8D%E4%BD%9Cexcel%E6%96%87%E4%BB%B6%EF%BC%89)   
+&ensp;[1.0 java操作excel文件](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E6%93%8D%E4%BD%9Cexcel%E6%96%87%E4%BB%B6)   
 &ensp;2. [java web调用kie server踩过的坑](https://github.com/zhangwei22/zhangwei.blogs/wiki/java-web%E8%B0%83%E7%94%A8kie-server%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91)   
 &ensp;3. [jsp页面直接跳转到jsp页面的乱码问题](https://github.com/zhangwei22/zhangwei.blogs/wiki/jsp%E9%A1%B5%E9%9D%A2%E7%9B%B4%E6%8E%A5%E8%B7%B3%E8%BD%AC%E5%88%B0jsp%E9%A1%B5%E9%9D%A2%E7%9A%84%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98)   
 &ensp;4. [java编译报错:LifecycleException](https://github.com/zhangwei22/zhangwei.blogs/wiki/LifecycleException:-Failed-to-start-component-%5BStandardEngine%5BCatalina%5D.StandardHost%5Blocalhost%5D.StandardContext)   
