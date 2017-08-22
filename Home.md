@@ -22,7 +22,8 @@
 
 * spring boot   
 &ensp;[1.0 spring boot在tomcat中启动报错](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-spring-boot%E5%9C%A8tomcat%E5%90%AF%E5%8A%A8%E6%8A%A5%E9%94%99%E8%A7%A3%E5%86%B3)   
-&ensp;[2.0 spring boot邮件服务](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-spring-boot:%E9%82%AE%E4%BB%B6%E6%9C%8D%E5%8A%A1)
+&ensp;[2.0 spring boot:邮件服务](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-spring-boot:%E9%82%AE%E4%BB%B6%E6%9C%8D%E5%8A%A1)   
+$ensp;[3.0 spring boot:rabbit mq](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-spring-boot:rabbit-mq)
 
 * spring cloud   
 
