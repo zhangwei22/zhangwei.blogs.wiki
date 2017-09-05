@@ -9,6 +9,7 @@
 * 原理机制   
 &ensp;[1.0 ip寻址的原理及arp协议、rarp协议的原理](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-ip寻址的原理及arp协议、rarp协议的原理)   
 &ensp;[2.0 线程的五种状态](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-线程的五种状态)   
+&ensp;[3.0 volatile与synchronized的区别](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-volatile%E4%B8%8Esynchronized%E7%9A%84%E5%8C%BA%E5%88%AB)
 
 * 算法   
 &ensp;[1.0 输出所有的组合](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-%E8%BE%93%E5%87%BA%E6%89%80%E6%9C%89%E7%9A%84%E7%BB%84%E5%90%88)   
