@@ -33,5 +33,5 @@
 &ensp;[2.0 ssh免密码登录](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-ssh%E5%85%8D%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)   
 &ensp;[3.0 mac删除IntelliJ安装缓存](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-mac%E5%88%A0%E9%99%A4IntelliJ%E5%AE%89%E8%A3%85%E7%BC%93%E5%AD%98)   
 &ensp;[4.0 mac mysql command not found](https://github.com/zhangwei22/zhangwei.blogs/wiki/4.0-mac-mysql--u-root--p--bash:-mysql:-command-not-found)   
-&ensp;[5.0 sql建表语句转java bean字段](https://github.com/zhangwei22/zhangwei.blogs/wiki/5.0-sql%E5%BB%BA%E8%A1%A8%E8%AF%AD%E5%8F%A5%E8%BD%ACjavabean)
+&ensp;[5.0 sql建表语句转java bean字段](https://github.com/zhangwei22/zhangwei.blogs/wiki/5.0-sql%E5%BB%BA%E8%A1%A8%E8%AF%AD%E5%8F%A5%E8%BD%ACjavabean)   
 &ensp;[6.0 mac执行git命令出现xcrun: error:](https://github.com/zhangwei22/zhangwei.blogs/wiki/6.0-mac%E6%89%A7%E8%A1%8Cgit%E5%91%BD%E4%BB%A4%E5%87%BA%E7%8E%B0xcrun:-error:-invalid-active-developer-path%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95)
