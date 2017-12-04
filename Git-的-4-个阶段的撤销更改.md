@@ -116,3 +116,5 @@ git reset --hard HEAD^
 git push -f
 ```
 ![git-reset-2](https://github.com/zhangwei22/wiki-resource/blob/master/blogs/git-reset/git07.png)   
+   
+原文地址：https://mp.weixin.qq.com/s/akvB2DO_1dpUrf-ol77MwQ
