@@ -26,8 +26,10 @@
 &ensp;[2.0 spring boot:邮件服务](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-spring-boot:%E9%82%AE%E4%BB%B6%E6%9C%8D%E5%8A%A1)   
 &ensp;[3.0 spring boot:rabbit mq](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-spring-boot:rabbit-mq)
 
-* spring cloud   
-
+* spring cloud  
+   
+* version control
+   
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
 &ensp;[2.0 ssh免密码登录](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0-ssh%E5%85%8D%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)   
