@@ -28,7 +28,7 @@
 
 * spring cloud  
    
-* version control
+* version control   
    
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
