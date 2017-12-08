@@ -27,6 +27,7 @@
 &ensp;[3.0 spring boot:rabbit mq](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-spring-boot:rabbit-mq)
 
 * spring cloud  
+&ensp;[1.0 有用的教程](https://github.com/zhangwei22/zhangwei.blogs/wiki/01%E3%80%81-spring-boot-cloud%E6%95%99%E7%A8%8B)
    
 * version control   
    
