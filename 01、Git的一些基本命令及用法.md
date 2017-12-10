@@ -88,6 +88,8 @@ $ git log --oneline --graph --decorate    //一个仓库的直线提交图标
 $ git log --oneline --stat    //显示每次提交的文件
 ```
    
+   
+
 * 查看/设置username和email:   
 ```
 // 查看   
@@ -96,4 +98,55 @@ $ git config user.email     #查看email:(zhangwei@daba.cn)
 // 设置   
 $ git config --global user.name "zhangwei"   
 $ git config --global user.email "928241517@qq.com"   
+```
+   
+   
+* 提交部分代码：   
+```
+$ git add cms/src/main/java/com/mimidai/cms/service/loan/LoanApplyService.java
+$ git status
+$ git stash -u -k
+$ git status
+$ git commit -m 'commit massege'
+$ git push
+$ git status
+$ git stash pop
+$ git log --online --stat
+```
+   
+   
+* bug分支：   
+```
+$ git stash
+$ git checkout master
+$ git checkout -b bug_001
+$ git add <filename>
+$ git commit -m “resole bug”
+$ git checkout master
+$ git merge -no-ff-m “merged resole bug” bug_001
+$ git branch -d bug_001  //-D 强制删除
+$ git checkout dev
+$ git stash list
+$ git stash pop
+```
+   
+   
+* .gitignore规则不生效的解决办法   
+把某些目录或文件加入忽略规则，按照上述方法定义后发现并未生效，原因是.gitignore只能忽略那些原来没有被追踪的文件，如果某些文件已经被纳入了版本管理中，则修改.gitignore是无效的。那么解决方法就是先把本地缓存删除（改变成未被追踪状态），然后再提交：   
+```
+$ git rm -r --cached .
+
+$ git add .
+
+$ git commit -m 'update .gitignore’
+```
+   
+   
+* 本地项目推到远程仓库   
+```
+$ git init  //创建版本库
+
+$ git remote add origin git@github.com:zhangwei22/projectname.git        //先在github新建projectname仓库，然后本地运行这个命令关联远程仓库
+
+$ git push --set-upstream origin master  //-u把本地和远程关联起来(git push它会提示你用这个命令关联)
 ```
