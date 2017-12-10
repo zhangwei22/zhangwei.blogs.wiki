@@ -30,7 +30,7 @@
 &ensp;[1.0 有用的教程](https://github.com/zhangwei22/zhangwei.blogs/wiki/01%E3%80%81-spring-boot-cloud%E6%95%99%E7%A8%8B)
    
 * version control   
-&ensp;[2.0 git四个撤回](https://github.com/zhangwei22/zhangwei.blogs/wiki/02%E3%80%81Git-%E7%9A%84-4-%E4%B8%AA%E9%98%B6%E6%AE%B5%E7%9A%84%E6%92%A4%E9%94%80%E6%9B%B4%E6%94%B9)
+&ensp;[2.0 Git的4个阶段的撤销更改](https://github.com/zhangwei22/zhangwei.blogs/wiki/02%E3%80%81Git-%E7%9A%84-4-%E4%B8%AA%E9%98%B6%E6%AE%B5%E7%9A%84%E6%92%A4%E9%94%80%E6%9B%B4%E6%94%B9)
    
 * 其他   
 &ensp;[1.0 java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
