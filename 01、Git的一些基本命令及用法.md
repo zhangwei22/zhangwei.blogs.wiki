@@ -90,7 +90,7 @@ $ git log --oneline --stat    //显示每次提交的文件
    
    
 
-* 查看/设置username和email:   
+* **查看/设置username和email:   **
 ```
 // 查看   
 $ git config user.name     #查看username:(zhangwei)   
@@ -115,7 +115,7 @@ $ git log --online --stat
 ```
    
    
-* bug分支：   
+* **bug分支：**   
 ```
 $ git stash
 $ git checkout master
@@ -131,7 +131,7 @@ $ git stash pop
 ```
    
    
-* .gitignore规则不生效的解决办法   
+* **.gitignore规则不生效的解决办法**   
 把某些目录或文件加入忽略规则，按照上述方法定义后发现并未生效，原因是.gitignore只能忽略那些原来没有被追踪的文件，如果某些文件已经被纳入了版本管理中，则修改.gitignore是无效的。那么解决方法就是先把本地缓存删除（改变成未被追踪状态），然后再提交：   
 ```
 $ git rm -r --cached .
@@ -142,7 +142,7 @@ $ git commit -m 'update .gitignore’
 ```
    
    
-* 本地项目推到远程仓库   
+* **本地项目推到远程仓库**   
 ```
 $ git init  //创建版本库
 
@@ -150,3 +150,4 @@ $ git remote add origin git@github.com:zhangwei22/projectname.git        //先�
 
 $ git push --set-upstream origin master  //-u把本地和远程关联起来(git push它会提示你用这个命令关联)
 ```
+   
