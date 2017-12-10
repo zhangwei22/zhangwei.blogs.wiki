@@ -90,7 +90,7 @@ $ git log --oneline --stat    //显示每次提交的文件
    
    
 
-* **查看/设置username和email:   **
+* **查看/设置username和email:**   
 ```
 // 查看   
 $ git config user.name     #查看username:(zhangwei)   
@@ -101,7 +101,7 @@ $ git config --global user.email "928241517@qq.com"
 ```
    
    
-* 提交部分代码：   
+* **提交部分代码：**   
 ```
 $ git add cms/src/main/java/com/mimidai/cms/service/loan/LoanApplyService.java
 $ git status
