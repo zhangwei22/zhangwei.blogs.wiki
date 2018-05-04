@@ -35,7 +35,7 @@
 &ensp;[3.0、Mac配置mergetool](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-Mac%E9%85%8D%E7%BD%AEmergetool)
    
 * 并发相关   
-&ensp;[1.0、表单重复提交解决方案](https://github.com/zhangwei22/zhangwei.blogs/wiki/01%E3%80%81%E8%A1%A8%E5%8D%95%E9%87%8D%E5%A4%8D%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+&ensp;[1.0、表单重复提交解决方案](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0%E3%80%81%E8%A1%A8%E5%8D%95%E9%87%8D%E5%A4%8D%E6%8F%90%E4%BA%A4%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 * 其他   
 &ensp;[1.0、java点滴](https://github.com/zhangwei22/zhangwei.blogs/wiki/1.0-java%E7%82%B9%E6%BB%B4)   
