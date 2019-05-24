@@ -31,7 +31,7 @@
    
 * version control   
 &ensp;[1.0、Git的常用命令及用法](https://github.com/zhangwei22/zhangwei.blogs/wiki/01%E3%80%81Git%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9F%BA%E6%9C%AC%E5%91%BD%E4%BB%A4%E5%8F%8A%E7%94%A8%E6%B3%95)   
-&ensp;[2.0、Git的4个阶段的撤销更改](https://github.com/zhangwei22/zhangwei.blogs/wiki/02%E3%80%81Git-%E7%9A%84-4-%E4%B8%AA%E9%98%B6%E6%AE%B5%E7%9A%84%E6%92%A4%E9%94%80%E6%9B%B4%E6%94%B9)   
+&ensp;[2.0、Git的4个阶段的撤销更改](https://github.com/zhangwei22/zhangwei.blogs/wiki/2.0%E3%80%81Git%E7%9A%844%E4%B8%AA%E9%98%B6%E6%AE%B5%E7%9A%84%E6%92%A4%E9%94%80%E6%9B%B4%E6%94%B9)   
 &ensp;[3.0、Mac配置mergetool](https://github.com/zhangwei22/zhangwei.blogs/wiki/3.0-Mac%E9%85%8D%E7%BD%AEmergetool)
    
 * 并发相关   
